@@ -11,7 +11,8 @@ Examples helper tools envisioned:
 -   verifiable credential generation and transmission
 -   self attestation of sufficiency of evidence
 -   MCP enablement for various tools
--
+-   agentic site crawling for high-risk domains
+-   VM pipeline for secure targeted domain access & logging
 
 ## Contributing
 
